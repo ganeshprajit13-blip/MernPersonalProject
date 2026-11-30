@@ -11,7 +11,7 @@ function Header() {
       />
 
       <nav className="flex gap-8">
-        <Link to="/" className="text-base hover:text-lime-400">Home</Link>
+        <Link to="/home" className="text-base hover:text-lime-400">Home</Link>
         <Link to="/about" className="text-base hover:text-lime-400">About</Link>
         <Link to="/services" className="text-base hover:text-lime-400">Services</Link>
         <Link to="/contact" className="text-base hover:text-lime-400">Contact</Link>
