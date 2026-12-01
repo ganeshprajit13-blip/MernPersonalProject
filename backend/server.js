@@ -10,7 +10,7 @@ app.get("/api/get",(req,res)=>{
     })
 })
 app.listen(5000,()=>{
-    console.log("Surever running on port 5000")
+    console.log("Server running on port 5K !!")
     console.log("Running..")
 
 

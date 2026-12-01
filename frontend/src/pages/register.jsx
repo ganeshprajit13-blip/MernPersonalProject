@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-const PREDEFINED_PIN = "1234"; // Change this to your desired 4-digit password
+const PREDEFINED_PIN = "1234"; 
 
 export default function Password() {
   const [pin, setPin] = useState("");
