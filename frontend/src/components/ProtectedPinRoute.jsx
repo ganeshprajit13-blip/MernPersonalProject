@@ -1,6 +1,6 @@
 import { Navigate, Outlet } from "react-router-dom";
 
-export default function ProtectedPinRoute({ children }) {
+function ProtectedPinRoute({ children }) {
   const isUnlocked = sessionStorage.getItem("site_unlocked") === "true";
 
   if (!isUnlocked) {
@@ -9,3 +9,5 @@ export default function ProtectedPinRoute({ children }) {
 
   return children ? children : <Outlet />;
 }
+
+export default ProtectedPinRoute;
