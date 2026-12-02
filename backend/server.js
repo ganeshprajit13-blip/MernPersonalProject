@@ -1,6 +1,7 @@
 const express=require("express")
 const cors=require("cors")
 const app=express()
+const jwt = require('jsonwebtoken');
 app.use(cors())
 app.use(express.json())
 app.get("/api/get",(req,res)=>{
