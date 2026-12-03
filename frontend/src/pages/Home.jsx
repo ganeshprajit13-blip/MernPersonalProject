@@ -2,7 +2,7 @@ function Home() {
   return (
     <div>
       <h1>Welcome to GreenCell 🌱</h1>
-      <p>Smart solutions for a greener future....</p>
+      <p>We help You Analyse RUL,SOH,SOC and smart Navigation for better battery life....</p>
     </div>
   );
 }
